@@ -1,0 +1,193 @@
+<resources>
+    <string name="app_name">VirtualGamePadMobile</string>
+
+    <!-- Main Menu -->
+    <string name="menu_start">ابدأ</string>
+    <string name="menu_settings">الإعدادات</string>
+    <string name="menu_about">حول</string>
+    <string name="menu_exit">خروج</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_theme_color">لون السمة</string>
+    <string name="settings_color_scheme">نظام الألوان</string>
+    <string name="settings_polling_interval">فترة الاستطلاع (مللي ثانية)</string>
+    <string name="settings_polling_interval_desc">اضبطها بحسب سرعة ردة فعلك\nكلما قلّت القيمة زادت السرعة</string>
+    <string name="settings_polling_interval_info">معلومات عن فترة الاستطلاع</string>
+    <string name="settings_haptic_feedback">الاستجابة اللمسية (الاهتزاز)</string>
+    <string name="settings_save_connection_credentials">تذكّر عنوان IP والمنفذ</string>
+    <string name="settings_full_screen">ملء الشاشة</string>
+    <string name="settings_keep_screen_on">إبقاء الشاشة قيد التشغيل</string>
+    <string name="settings_customize_layout">تخصيص تخطيط وحدة التحكم</string>
+    <string name="settings_error_save">تعذّر حفظ الإعدادات</string>
+
+    <!-- About Screen -->
+    <string name="about_title">🎮 Virtual GamePad Mobile</string>
+    <string name="about_version">الإصدار %s</string>
+    <string name="about_view_license">عرض الترخيص</string>
+    <string name="about_latest_release">أحدث إصدار</string>
+    <string name="about_description">تطبيق للجوال يحوّل هاتفك إلى وحدة تحكم لألعاب الحاسوب.</string>
+    <string name="about_source_code">الشيفرة المصدرية</string>
+    <string name="about_project_website">موقع المشروع</string>
+    <string name="about_report_issues">الإبلاغ عن مشكلة</string>
+    <string name="about_dev_version">قيد التطوير</string>
+
+    <!-- Gamepad Customization -->
+    <string name="customization_title">تخصيص وحدة التحكم</string>
+    <string name="customization_desc">خصّص ظهور كل زر وحجمه وموضعه</string>
+    <string name="customization_export">تصدير</string>
+    <string name="customization_preview">معاينة وحدة التحكم</string>
+    <string name="customization_import">استيراد</string>
+    <string name="customization_export_title">تصدير الإعدادات</string>
+    <string name="customization_export_desc">انسخ ملف JSON هذا لمشاركة إعداداتك أو حفظها كنسخة احتياطية:</string>
+    <string name="customization_export_label">JSON تخطيط وحدة التحكم</string>
+    <string name="customization_copy">نسخ</string>
+    <string name="customization_done">تم</string>
+    <string name="customization_import_title">استيراد الإعدادات</string>
+    <string name="customization_import_desc">الصق إعدادات JSON لاستيرادها:</string>
+    <string name="customization_import_error">خطأ: تنسيق JSON غير صالح</string>
+    <string name="customization_import_placeholder">الصق JSON هنا...</string>
+    <string name="customization_error_save">تعذّر حفظ إعدادات الأزرار</string>
+
+    <!-- Connect Screen -->
+    <string name="connect_qr_error_format">تنسيق رمز QR غير صالح</string>
+    <string name="connect_qr_error_processing">خطأ في معالجة رمز QR: %s</string>
+    <string name="connect_qr_error_scanning">خطأ في مسح رمز QR: %s</string>
+    <string name="connect_camera_permission_denied">إذن الكاميرا مطلوب لمسح رموز QR</string>
+    <string name="connect_error_ip">تنسيق عنوان IP غير صالح</string>
+    <string name="connect_error_ipv6">عناوين IPv6 غير مدعومة. استخدم عنوان IPv4 الذي يعرضه الخادم.</string>
+    <string name="connect_error_port">رقم المنفذ غير صالح (يجب أن يكون بين 1 و65535)</string>
+    <string name="connect_error_params">معلمات الاتصال غير صالحة</string>
+    <string name="connect_scan_qr">مسح رمز QR</string>
+    <string name="connect_ip_label">عنوان IP</string>
+    <string name="connect_port_label">المنفذ</string>
+    <string name="connect_button">اتصال</string>
+    <string name="connect_download_server">تنزيل الخادم</string>
+
+    <!-- Connecting Screen -->
+    <string name="connecting_success">تم الاتصال! جارٍ إعادة التوجيه...</string>
+    <string name="connecting_status">جارٍ الاتصال بـ %1$s:%2$s…</string>
+    <string name="connecting_error_title">خطأ في الاتصال</string>
+    <string name="connecting_retry">إعادة المحاولة</string>
+    <string name="connecting_diagnostics">تشغيل التشخيص</string>
+    <string name="connecting_preparing">جارٍ تجهيز الاتصال…</string>
+    <string name="connecting_failed">فشل الاتصال: %s</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_title">تشخيص الاتصال</string>
+    <string name="diagnostics_running">جارٍ تشغيل التشخيص…</string>
+    <string name="diagnostics_step_wifi">جارٍ فحص اتصال Wi-Fi…</string>
+    <string name="diagnostics_step_ip">جارٍ فحص عنوان IP المحلي…</string>
+    <string name="diagnostics_step_subnet">جارٍ فحص توافق الشبكة الفرعية…</string>
+    <string name="diagnostics_step_ping">جارٍ إرسال ping إلى الخادم…</string>
+    <string name="diagnostics_step_port">جارٍ فحص منفذ الخادم…</string>
+
+    <string name="diagnostics_pass_wifi">شبكة Wi-Fi مفعّلة ومتصلة.</string>
+    <string name="diagnostics_fail_wifi">شبكة Wi-Fi غير متصلة. يرجى الاتصال بشبكتك المحلية.</string>
+
+    <string name="diagnostics_pass_ip">تم العثور على عنوان IP المحلي: %s</string>
+    <string name="diagnostics_fail_ip">تعذّر تحديد عنوان IP المحلي.</string>
+
+    <string name="diagnostics_pass_subnet">الجهاز والخادم على الشبكة الفرعية نفسها.</string>
+    <string name="diagnostics_fail_subnet">يبدو أن الجهاز (%1$s) والخادم (%2$s) على شبكتين فرعيتين مختلفتين. يجب أن يكونا على الشبكة المحلية نفسها.</string>
+
+    <string name="diagnostics_pass_ping">استجاب الخادم لـ ping.</string>
+    <string name="diagnostics_fail_ping">لم يستجب الخادم لـ ping. تحقق من أن الحاسوب يعمل وأنه متصل بالشبكة نفسها.</string>
+
+    <string name="diagnostics_pass_port">يمكن الوصول إلى منفذ الخادم %d.</string>
+    <string name="diagnostics_fail_port">تعذّر الاتصال بالمنفذ %d. تحقق من أن تطبيق الخادم يعمل وأن جدار حماية Windows يسمح بالاتصال.</string>
+
+    <string name="diagnostics_close">إغلاق</string>
+
+    <!-- Gamepad Screen -->
+    <string name="gamepad_connection_lost_error">انقطع الاتصال: %s</string>
+    <string name="gamepad_connection_lost">انقطع الاتصال</string>
+
+    <!-- QR Code Scanner -->
+    <string name="qr_scan_prompt">امسح رمز QR المعروض على الخادم</string>
+
+    <!-- General Errors -->
+    <string name="error_unexpected">خطأ غير متوقع: %s</string>
+    <string name="error_unknown">غير معروف</string>
+    <string name="error_unknown_connection">خطأ غير معروف في الاتصال</string>
+    <string name="error_connect">خطأ في الاتصال: %s</string>
+    <string name="error_connection_lost">انقطع الاتصال: %s</string>
+
+    <!-- Button Anchors -->
+    <string name="anchor_top_left">أعلى اليسار</string>
+    <string name="anchor_top_center">أعلى الوسط</string>
+    <string name="anchor_top_right">أعلى اليمين</string>
+    <string name="anchor_center_left">وسط اليسار</string>
+    <string name="anchor_center">الوسط</string>
+    <string name="anchor_center_right">وسط اليمين</string>
+    <string name="anchor_bottom_left">أسفل اليسار</string>
+    <string name="anchor_bottom_center">أسفل الوسط</string>
+    <string name="anchor_bottom_right">أسفل اليمين</string>
+
+    <!-- Button Components -->
+    <string name="component_left_analog">عصا التحكم اليسرى</string>
+    <string name="component_right_analog">عصا التحكم اليمنى</string>
+    <string name="component_dpad">لوحة الاتجاهات (D-Pad)</string>
+    <string name="component_face_buttons">الأزرار الأمامية (A/B/X/Y)</string>
+    <string name="component_left_trigger">الزناد الأيسر (LT)</string>
+    <string name="component_right_trigger">الزناد الأيمن (RT)</string>
+    <string name="component_left_shoulder">الزر الجانبي الأيسر (LB)</string>
+    <string name="component_right_shoulder">الزر الجانبي الأيمن (RB)</string>
+    <string name="component_select">تحديد (View)</string>
+    <string name="component_start">ابدأ (Menu)</string>
+
+    <!-- Color Schemes -->
+    <string name="scheme_light">الوضع الفاتح</string>
+    <string name="scheme_dark">الوضع الداكن</string>
+    <string name="scheme_system">افتراضي النظام</string>
+
+    <!-- Colors -->
+    <string name="color_red">أحمر</string>
+    <string name="color_green">أخضر</string>
+    <string name="color_blue">أزرق</string>
+
+    <!-- Theme Preview -->
+    <string name="theme_preview_title">لوحة ألوان السمة</string>
+    <string name="theme_preview_primary">الألوان الأساسية</string>
+    <string name="theme_preview_secondary">الألوان الثانوية</string>
+    <string name="theme_preview_tertiary">الألوان الثالثية</string>
+    <string name="theme_preview_surface">ألوان السطح</string>
+    <string name="theme_preview_background">ألوان الخلفية</string>
+    <string name="theme_preview_error">ألوان الخطأ</string>
+    <string name="theme_preview_other">ألوان أخرى</string>
+
+    <!-- Face Buttons -->
+    <string name="button_a">A</string>
+    <string name="button_b">B</string>
+    <string name="button_x">X</string>
+    <string name="button_y">Y</string>
+
+    <!-- Composables & Buttons -->
+    <string name="button_lt">LT</string>
+    <string name="button_rt">RT</string>
+    <string name="button_l_shoulder">LSHLDR</string>
+    <string name="button_r_shoulder">RSHLDR</string>
+    <string name="button_visible">ظاهر</string>
+    <string name="button_hidden">مخفي</string>
+    <string name="button_anchor_position">موضع التثبيت</string>
+    <string name="button_scale_format">الحجم: %.2fx</string>
+    <string name="button_offset_x_format">الإزاحة X: %.2f× baseDp</string>
+    <string name="button_offset_y_format">الإزاحة Y: %.2f× baseDp</string>
+    <string name="content_desc_decrease">إنقاص</string>
+    <string name="content_desc_increase">زيادة</string>
+    <string name="content_desc_expand">توسيع</string>
+    <string name="content_desc_button">زر %s</string>
+    <string name="content_desc_dpad_button">زر لوحة الاتجاهات %s</string>
+
+    <!-- Common Actions -->
+    <string name="back">رجوع</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="reset">إعادة ضبط</string>
+
+    <!-- Errors -->
+    <string name="error_min_value">يجب ألا تقل القيمة عن %s</string>
+    <string name="error_max_value">يجب ألا تزيد القيمة عن %s</string>
+    <string name="error_invalid_number">يرجى إدخال رقم صالح</string>
+
+</resources>
